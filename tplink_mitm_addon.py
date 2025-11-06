@@ -45,11 +45,6 @@ class TPLinkDecryptor:
                         self.rsa = line.split('\t')[1]
         except Exception as e:
             ctx.log.error(f"Failed to load keys from keys.txt: {e}")
-            # Fallback to hardcoded keys
-            self.key = "1762107613852746"
-            self.iv = "1762107613852367"
-            self.hash = "920a85b8ac8095b49983f8489c1a4afb"
-            self.seq = "584491451"
         
     def load(self, loader):
         """Called when addon is loaded"""
